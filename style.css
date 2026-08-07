@@ -1033,8 +1033,8 @@ bottom: 26%;
   align-items: center;
   justify-content: center;
   position: relative;
-  margin: 0 auto 14px;
-  padding: 7px 42px;
+  margin: 0 auto 4px;
+  padding: 6px 40px;
   background: #F2B8C4;
   clip-path: polygon(
     0% 0%,
@@ -1066,54 +1066,76 @@ bottom: 26%;
   position: relative;
   z-index: 1;
   font-family: var(--font-title);
-  font-size: clamp(14px, 2.8vw, 18px);
+  font-size: clamp(13px, 2.6vw, 16px);
   font-weight: 500;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.14em;
   color: var(--color-charcoal);
   line-height: 1.4;
   white-space: nowrap;
 }
 
+.decor-title-container {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 14px;
+}
+
 .decor-section-title {
   font-family: var(--font-title);
-  font-size: clamp(27px, 5.5vw, 48px);
+  font-size: clamp(26px, 5.5vw, 42px);
   font-weight: 600;
   color: var(--color-pink);
-  margin: 0 0 12px 0;
-  letter-spacing: 0.05em;
+  margin: 0;
+  letter-spacing: 0.06em;
+  padding-left: 28px;
+}
+
+.decor-title-sparkle {
+  position: absolute;
+  left: -6px;
+  top: 50%;
+  transform: translateY(-55%);
+  width: clamp(28px, 6vw, 42px);
+  height: auto;
+  pointer-events: none;
 }
 
 .decor-section-subtitle-container {
-  position: relative;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  /* max-width: 580px; */
   margin: 0 auto;
-  padding: 0 45px;
+  width: 100%;
+  max-width: 520px;
 }
 
-.decor-subtitle-heart {
-  position: absolute;
-  left: 5px;
-  top: -4px;
-  width: clamp(34px, 8vw, 48px);
+.decor-subtitle-divider {
+  width: 100%;
+  max-width: clamp(200px, 70vw, 280px);
   height: auto;
+  display: block;
+  opacity: 0.55;
+  transform: scaleY(0.65);
+  transform-origin: center;
 }
 
 .decor-section-subtitle {
   font-family: var(--font-title);
-  font-size: clamp(16px, 3vw, 28px);
-  font-weight: 700;
-  line-height: 1.6;
+  font-size: clamp(17px, 3vw, 22px);
+  font-weight: 600;
+  line-height: 1.7;
   color: var(--color-charcoal);
-  margin: 0;
+  margin: 12px 0;
+  letter-spacing: 0.04em;
 }
 
 .decor-section-subtitle .text-pink {
-  font-weight: 900;
+  color: var(--color-pink);
+  font-weight: bolder;
   font-size: 20px;
-
 }
 
 .decor-carousel-wrapper {

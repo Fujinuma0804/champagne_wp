@@ -3634,6 +3634,8 @@ bottom: 26%;
 
   .highlight-underline {
     background: linear-gradient(180deg, transparent 60%, #FFF87B 90%);
+    font-weight: bolder;
+    font-size: 30px;
   }
 
   .product-card {

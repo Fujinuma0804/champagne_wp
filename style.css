@@ -1030,7 +1030,7 @@ bottom: 26%;
 
 .decor-section-title {
   font-family: var(--font-title);
-  font-size: clamp(24px, 5.5vw, 48px);
+  font-size: clamp(27px, 5.5vw, 48px);
   font-weight: 600;
   color: var(--color-pink);
   margin: 0 0 12px 0;
@@ -1057,8 +1057,8 @@ bottom: 26%;
 
 .decor-section-subtitle {
   font-family: var(--font-title);
-  font-size: clamp(14px, 3vw, 28px);
-  font-weight: 500;
+  font-size: clamp(16px, 3vw, 28px);
+  font-weight: 900;
   line-height: 1.6;
   color: var(--color-charcoal);
   margin: 0;
@@ -3375,7 +3375,7 @@ bottom: 26%;
     left: -50px;
   }
   .comb-header-sparkle.left-bottom {
-     left: -60px;
+     left: -30px;
        height: 27px;
 }
 .combinations-subtitle {

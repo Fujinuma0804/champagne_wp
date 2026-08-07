@@ -1023,9 +1023,55 @@ bottom: 26%;
 
 .decor-header-ornament {
   display: block;
-  margin: 20px auto 30px auto;
+  margin: 20px auto 18px auto;
   width: clamp(240px, 30vw, 238px);
   height: auto;
+}
+
+.decor-ribbon-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin: 0 auto 14px;
+  padding: 7px 42px;
+  background: #F2B8C4;
+  clip-path: polygon(
+    0% 0%,
+    100% 0%,
+    calc(100% - 14px) 50%,
+    100% 100%,
+    0% 100%,
+    14px 50%
+  );
+}
+
+.decor-ribbon-label::before {
+  content: "";
+  position: absolute;
+  inset: 1.5px;
+  background: #FFF9FA;
+  clip-path: polygon(
+    0% 0%,
+    100% 0%,
+    calc(100% - 13px) 50%,
+    100% 100%,
+    0% 100%,
+    13px 50%
+  );
+  z-index: 0;
+}
+
+.decor-ribbon-label-text {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-title);
+  font-size: clamp(14px, 2.8vw, 18px);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: var(--color-charcoal);
+  line-height: 1.4;
+  white-space: nowrap;
 }
 
 .decor-section-title {
@@ -1058,10 +1104,16 @@ bottom: 26%;
 .decor-section-subtitle {
   font-family: var(--font-title);
   font-size: clamp(16px, 3vw, 28px);
-  font-weight: 900;
+  font-weight: 700;
   line-height: 1.6;
   color: var(--color-charcoal);
   margin: 0;
+}
+
+.decor-section-subtitle .text-pink {
+  font-weight: 900;
+  font-size: 20px;
+
 }
 
 .decor-carousel-wrapper {

@@ -1134,7 +1134,6 @@ bottom: 26%;
 
 .decor-section-subtitle .text-pink {
   color: var(--color-pink);
-  font-weight: bolder;
   font-size: 20px;
 }
 
@@ -3503,7 +3502,7 @@ bottom: 26%;
     left: 0;
   }
   .paid-section-title {
-    padding: 0 35px;
+    padding: 0 20px;
   }
   .footer-links {
     gap: 10px 10px;
@@ -3731,6 +3730,11 @@ bottom: 26%;
 .paid-cards-wrapper {
   width: 105%;
   padding: 20px 10px;
+}
+
+.title-pink {
+  font-weight: bolder;
+  font-size: 28px;
 }
 }
 

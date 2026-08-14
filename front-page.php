@@ -1,26 +1,13 @@
-<!DOCTYPE html>
-<html lang="ja">
+<?php
+/**
+ * Front page template — main landing page
+ *
+ * @package Bottle_LP
+ */
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>かわいいオリシャン ぜんぶここで。</title>
-  <meta name="description" content="かわいいオリジナルシャンパン（オリシャン）の作成ならこちら。6本からOK、送料無料、LINEで即対応！">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Noto+Sans+JP:wght@100..900&family=Noto+Serif+JP:wght@200..900&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&family=Playwrite+US+Trad:wght@100..400&family=Sacramento&display=swap"
-    rel="stylesheet">
-  <link
-    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700&family=Playfair+Display:ital,wght@1,500&display=swap"
-    rel="stylesheet">
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Noto+Sans+JP:wght@100..900&family=Noto+Serif+JP:wght@200..900&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&family=Sacramento&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=1.1">
-</head>
+get_header();
+?>
 
-<body>
   <div class="page-container">
     <header class="hero-section">
       <div class="hero-inner">
@@ -28,20 +15,20 @@
           <div class="hero-title-container">
             <h1 class="hero-title">
               <span class="text-pink">かわいい</span>オリシャン<br>
-              ぜんぶここで。<span class="heart-wrapper"><img src="assets/heart-banner.png" alt="ハート" class="heart-icon"></span>
+              ぜんぶここで。<span class="heart-wrapper"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/heart-banner.png' ); ?>" alt="ハート" class="heart-icon"></span>
             </h1>
           </div>
 
           <div class="hero-info-container">
             <div class="badges-row">
               <div class="badges-card">
-                <img src="assets/bottle-circle.svg" alt="">
+                <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/bottle-circle.svg' ); ?>" alt="">
               </div>
               <div class="badges-card">
-                <img src="assets/bottle-circle-2.svg" alt="">
+                <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/bottle-circle-2.svg' ); ?>" alt="">
               </div>
               <div class="badges-card">
-                <img src="assets/bottle-circle-3.svg" alt="">
+                <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/bottle-circle-3.svg' ); ?>" alt="">
               </div>
             </div>
 
@@ -50,8 +37,8 @@
             </p>
 
             <div class="cta-wrapper">
-              <a href="#" class="cta-button" id="line-cta">
-                <img src="assets/line-icon.svg" alt="LINE" class="cta-icon">
+              <a href="<?php echo esc_url( BOTTLE_LP_LINE_URL ); ?>" class="cta-button" id="line-cta">
+                <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/line-icon.svg' ); ?>" alt="LINE" class="cta-icon">
                 <span>LINEでかんたん注文・相談</span>
               </a>
             </div>
@@ -59,7 +46,7 @@
         </div>
 
         <div class="bottles-container">
-          <img src="assets/bottles-group.png" alt="オリジナルシャンパン" class="bottles-group-img">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/bottles-group.png' ); ?>" alt="オリジナルシャンパン" class="bottles-group-img">
         </div>
       </div>
     </header>
@@ -67,15 +54,18 @@
     <section class="reason-for-choosing">
       <div class="reason-header-container">
         <div class="reason-english-title">
-          <img src="assets/star.svg" alt="sparkle" class="sparkle-icon-small left">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/star.svg' ); ?>" alt="sparkle" class="sparkle-icon-small left">
           <span class="english-text">Reason for choosing</span>
-          <img src="assets/heart.svg" alt="heart" class="heart-icon-small">
-          <img src="assets/star.svg" alt="sparkle" class="sparkle-icon-small right">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/heart.svg' ); ?>" alt="heart" class="heart-icon-small">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/star.svg' ); ?>" alt="sparkle" class="sparkle-icon-small right">
         </div>
         <h2 class="reason-japanese-title">
-          <img src="assets/heart.svg" alt="heart" class="title-heart-left">
-          当店が<span class="text-pink">選ばれる理由</span>
-          <img src="assets/heart.svg" alt="heart" class="title-heart-right">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/heart.svg' ); ?>" alt="" class="title-heart-left" aria-hidden="true">
+          <span class="reason-japanese-title-text">
+            おりしゃんえーすが<br>
+            <span class="text-pink">選ばれる理由</span>
+          </span>
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/heart.svg' ); ?>" alt="" class="title-heart-right" aria-hidden="true">
         </h2>
       </div>
 
@@ -84,43 +74,43 @@
           <div class="card-header">
             <div class="card-header-left">
               <span class="card-number">01</span>
-              <img src="assets/heart.svg" alt="heart" class="card-heart">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/heart.svg' ); ?>" alt="heart" class="card-heart">
             </div>
           </div>
           <div class="card-media">
-            <img src="assets/truck-icon.png" alt="送料無料" class="card-img-truck">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/truck-icon.png' ); ?>" alt="送料無料" class="card-img-truck">
           </div>
           <h3 class="card-title text-pink">送料無料</h3>
-          <img src="assets/star.svg" alt="sparkle" class="card-sparkle first">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/star.svg' ); ?>" alt="sparkle" class="card-sparkle first">
         </div>
          <div class="reason-card">
           <div class="card-header">
             <div class="card-header-left">
               <span class="card-number">02</span>
-              <img src="assets/heart.svg" alt="heart" class="card-heart">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/heart.svg' ); ?>" alt="heart" class="card-heart">
             </div>
           </div>
           <div class="card-media card-media-center">
-            <img src="assets/y-icon.png" alt="本数割引あり" class="card-img-product4">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/y-icon.png' ); ?>" alt="本数割引あり" class="card-img-product4">
           </div>
           <h3 class="card-title text-pink">本数割引あり</h3>
-          <img src="assets/star.svg" alt="sparkle" class="card-sparkle fourth">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/star.svg' ); ?>" alt="sparkle" class="card-sparkle fourth">
         </div>
         <div class="reason-card">
           <div class="card-header">
             <div class="card-header-left">
               <span class="card-number">03</span>
-              <img src="assets/heart.svg" alt="heart" class="card-heart">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/heart.svg' ); ?>" alt="heart" class="card-heart">
             </div>
             <div class="card-header-right">
               <span class="badge-top">選べる<span class="text-pink">13</span>色</span>
             </div>
           </div>
           <div class="card-media">
-            <img src="assets/bottles-card-img.png" alt="ネックカバー" class="card-img-product1">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/bottles-card-img.png' ); ?>" alt="ネックカバー" class="card-img-product1">
           </div>
           <h3 class="card-title">ネックカバー<br><span class="text-pink">色変無料</span></h3>
-          <img src="assets/star.svg" alt="sparkle" class="card-sparkle second">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/star.svg' ); ?>" alt="sparkle" class="card-sparkle second">
         </div>
 
         
@@ -129,14 +119,14 @@
           <div class="card-header">
             <div class="card-header-left">
               <span class="card-number">04</span>
-              <img src="assets/heart.svg" alt="heart" class="card-heart">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/heart.svg' ); ?>" alt="heart" class="card-heart">
             </div>
           </div>
           <div class="card-media">
-            <img src="assets/product-2.png" alt="無料オプションが沢山" class="card-img-product2">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/product-2.png' ); ?>" alt="無料オプションが沢山" class="card-img-product2">
           </div>
           <h3 class="card-title"><span class="text-pink">無料オプション</span>が<br><span class="text-pink">沢山</span></h3>
-          <img src="assets/star.svg" alt="sparkle" class="card-sparkle third">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/star.svg' ); ?>" alt="sparkle" class="card-sparkle third">
         </div>
 
        
@@ -145,265 +135,57 @@
       <div class="reason-footer">
         <p class="footer-sub-text">\ 人気オプションが無料だから /</p>
         <h3 class="footer-main-text">
-          <img src="assets/start-filled-1.svg" alt="sparkle" class="footer-sparkle-img sparkle-left">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/start-filled-1.svg' ); ?>" alt="sparkle" class="footer-sparkle-img sparkle-left">
           <span class="highlight-underline">トータルで安くなる！</span>
-          <img src="assets/star-filled-2.svg" alt="sparkle" class="footer-sparkle-img sparkle-right">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/star-filled-2.svg' ); ?>" alt="sparkle" class="footer-sparkle-img sparkle-right">
         </h3>
       </div>
     </section>
 
     <section class="line-up-section">
       <div class="line-up-header">
-        <img src="./assets/title-sec.svg" alt="ラインナップ" class="not-show">
-        <img src="./assets/title-sec-pc.svg" alt="ラインナップ" class="show">
-        <img src="./assets/sec-divider.png" alt="divider" class="not-show">
+        <div class="lineup-title">
+          <div class="lineup-title-sub" role="img" aria-label="主役をもっと輝かせる">
+            <svg class="lineup-title-arc" viewBox="0 0 420 45" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <path id="lineupTitleArc" d="M 24 46 Q 210 6 396 46" fill="none"/>
+              </defs>
+              <text fill="#FF457D" font-size="18" font-weight="700" letter-spacing="2">
+                <textPath href="#lineupTitleArc" startOffset="50%" text-anchor="middle">＼ 主役をもっと輝かせる ♡ ／</textPath>
+              </text>
+            </svg>
+          </div>
+          <h2 class="lineup-title-main">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/start-filled-1.svg' ); ?>" alt="" class="lineup-sparkle sparkle-left" aria-hidden="true">
+            <span class="lineup-title-text">
+              <span class="lineup-title-dark">かわいいを、</span>
+              <span class="lineup-title-pink">もっと特別に。<span class="lineup-heart" aria-hidden="true">♡</span></span>
+            </span>
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/star-filled-2.svg' ); ?>" alt="" class="lineup-sparkle sparkle-right" aria-hidden="true">
+          </h2>
+        </div>
+        <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/sec-divider.png' ); ?>" alt="divider" class="not-show lineup-divider">
         <h3>
           リボン・王冠・ラインストーン・チャームなど<br />
           組み合わせは<span class="text-pink">自由自在</span>。
         </h3>
       </div>
       <div class="content-section-second">
-        <img src="./assets/sp.png" alt="" class="not-show">
-        <img src="./assets/pc.png" alt="" class="show">
+        <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/sp.png' ); ?>" alt="" class="not-show">
+        <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/pc.png' ); ?>" alt="" class="show">
       </div>
 
       <!-- Product Slider Container -->
       <div class="product-slider-wrapper">
         <div class="product-slider-track">
-          <!-- Slide 1 (Green Apple) -->
-          <div class="product-slider-slide">
-            <div class="product-card no-1-badge">
-              <img src="./assets/no-1-badge.svg" alt="人気No.1" class="product-badge-no1">
-              <div class="product-left">
-                <img src="./assets/real-bottle-1.png" alt="バーロワイヤル グリーンアップル味" class="product-bottle-img">
-                <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-left">
-              </div>
-              <div class="product-right">
-                <img src="./assets/divider-top.svg" alt="divider" class="product-divider divider-top">
-                <h4 class="product-title-text">バーロワイヤル<br>グリーンアップル味</h4>
-                <img src="./assets/divider-bottom.svg" alt="divider" class="product-divider divider-bottom">
-                <div class="alc-badge">ALC 3.9%</div>
-                <span class="campaign-badge-wrapper">♡ 
-                <div class="campaign-badge">夏のキャンペーン</div> ♡</span>
-                <div class="price-label">1本あたり</div>
-                <div class="price-value-container">
-                  <span class="price-number">2,400</span><span class="price-unit">円</span>
-                  <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-right">
-                </div>
-                <div class="tax-text">（税込2,640円）</div>
-              </div>
-            </div>
-          </div>
-          <!-- Slide 2 (Conto Brut) -->
-          <div class="product-slider-slide">
-            <div class="product-card">
-              <div class="product-left">
-                <img src="./assets/real-bottle-3.png" alt="コントブリュット (辛口)" class="product-bottle-img">
-                <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-left">
-              </div>
-              <div class="product-right">
-                <img src="./assets/divider-top.svg" alt="divider" class="product-divider divider-top">
-                <h4 class="product-title-text">コントブリュット<br>（辛口）</h4>
-                <img src="./assets/divider-bottom.svg" alt="divider" class="product-divider divider-bottom">
-                <div class="alc-badge">ALC 10.5%</div>
-                <div class="price-label">1本あたり</div>
-                <div class="price-value-container">
-                  <span class="price-number">2,100</span><span class="price-unit">円</span>
-                  <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-right">
-                </div>
-                <div class="tax-text">（税込2,310円）</div>
-              </div>
-            </div>
-          </div>
-          <!-- Slide 3 (Mommendol Ice) -->
-          <div class="product-slider-slide">
-            <div class="product-card">
-              <div class="product-left">
-                <img src="./assets/real-bottle-4.png" alt="モマンドールアイス (甘口)" class="product-bottle-img">
-                <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-left">
-              </div>
-              <div class="product-right">
-                <img src="./assets/divider-top.svg" alt="divider" class="product-divider divider-top">
-                <h4 class="product-title-text">モマンドールアイス<br>（甘口）</h4>
-                <img src="./assets/divider-bottom.svg" alt="divider" class="product-divider divider-bottom">
-                <div class="alc-badge">ALC 8.5%</div>
-                <div class="price-label">1本あたり</div>
-                <div class="price-value-container">
-                  <span class="price-number">2,350</span><span class="price-unit">円</span>
-                  <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-right">
-                </div>
-                <div class="tax-text">（税込2,585円）</div>
-              </div>
-            </div>
-          </div>
-          <!-- Slide 4 (Cidre) -->
-          <div class="product-slider-slide">
-            <div class="product-card no-1-badge">
-              <img src="./assets/no-2-badge.svg" alt="度数2%" class="product-badge-no1">
-              <div class="product-left">
-                <img src="./assets/real-bottle-5.png" alt="シードル" class="product-bottle-img">
-                <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-left">
-              </div>
-              <div class="product-right">
-                <img src="./assets/divider-top.svg" alt="divider" class="product-divider divider-top">
-                <h4 class="product-title-text">シードル</h4>
-                <img src="./assets/divider-bottom.svg" alt="divider" class="product-divider divider-bottom">
-                <div class="alc-badge">ALC 2%</div>
-                <div class="price-label">1本あたり</div>
-                <div class="price-value-container">
-                  <span class="price-number">2,600</span><span class="price-unit">円</span>
-                  <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-right">
-                </div>
-                <div class="tax-text">（税込2,860円）</div>
-              </div>
-            </div>
-          </div>
-          <!-- Slide 5 (Listel Grape) -->
-          <div class="product-slider-slide">
-            <div class="product-card">
-              <div class="product-left">
-                <img src="./assets/real-bottle-6.png" alt="リステルグレープ (甘口)" class="product-bottle-img">
-                <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-left">
-              </div>
-              <div class="product-right">
-                <img src="./assets/divider-top.svg" alt="divider" class="product-divider divider-top">
-                <h4 class="product-title-text">リステルグレープ<br>（甘口）</h4>
-                <img src="./assets/divider-bottom.svg" alt="divider" class="product-divider divider-bottom">
-                <div class="alc-badge">ALC 2.5%</div>
-                <div class="price-label">1本あたり</div>
-                <div class="price-value-container">
-                  <span class="price-number">2,770</span><span class="price-unit">円</span>
-                  <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-right">
-                </div>
-                <div class="tax-text">（税込3,047円）</div>
-              </div>
-            </div>
-          </div>
-          <!-- Slide 6 (Non-Alcohol White Grape) -->
-          <div class="product-slider-slide">
-            <div class="product-card">
-              <div class="product-left">
-                <img src="./assets/real-bottle-7.png" alt="ノンアルコール ホワイトグレープ (甘口)" class="product-bottle-img">
-                <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-left">
-              </div>
-              <div class="product-right">
-                <img src="./assets/divider-top.svg" alt="divider" class="product-divider divider-top">
-                <h4 class="product-title-text">ノンアルコール<br>ホワイトグレープ<br>（甘口）</h4>
-                <img src="./assets/divider-bottom.svg" alt="divider" class="product-divider divider-bottom">
-                <div class="price-label">1本あたり</div>
-                <div class="price-value-container">
-                  <span class="price-number">2,150</span><span class="price-unit">円</span>
-                  <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-right">
-                </div>
-                <div class="tax-text">（税込2,365円）</div>
-              </div>
-            </div>
-          </div>
-          <!-- Slide 7 (Delica Plan) -->
-          <div class="product-slider-slide">
-            <div class="product-card">
-              <div class="product-left">
-                <img src="./assets/real-bottle-8.png" alt="デリカプラン (やや甘口)" class="product-bottle-img">
-                <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-left">
-              </div>
-              <div class="product-right">
-                <img src="./assets/divider-top.svg" alt="divider" class="product-divider divider-top">
-                <h4 class="product-title-text">デリカプラン<br>（やや甘口）</h4>
-                <img src="./assets/divider-bottom.svg" alt="divider" class="product-divider divider-bottom">
-                <div class="alc-badge">ALC 8.5%</div>
-                <div class="price-label">1本あたり</div>
-                <div class="price-value-container">
-                  <span class="price-number">2,550</span><span class="price-unit">円</span>
-                  <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-right">
-                </div>
-                <div class="tax-text">（税込2,805円）</div>
-              </div>
-            </div>
-          </div>
-          <!-- Slide 8 (Bar Royal Strawberry) -->
-          <div class="product-slider-slide">
-            <div class="product-card">
-              <div class="product-left">
-                <img src="./assets/real-bottle-9.png" alt="バーロワイヤル ストロベリー味 (甘口)" class="product-bottle-img">
-                <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-left">
-              </div>
-              <div class="product-right">
-                <img src="./assets/divider-top.svg" alt="divider" class="product-divider divider-top">
-                <h4 class="product-title-text">バーロワイヤル<br>ストロベリー味<br>（甘口）</h4>
-                <img src="./assets/divider-bottom.svg" alt="divider" class="product-divider divider-bottom">
-                <div class="alc-badge">ALC 3.9%</div>
-                <div class="price-label">1本あたり</div>
-                <div class="price-value-container">
-                  <span class="price-number">2,600</span><span class="price-unit">円</span>
-                  <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-right">
-                </div>
-                <div class="tax-text">（税込2,860円）</div>
-              </div>
-            </div>
-          </div>
-          <!-- Slide 9 (Patio Peach) -->
-          <div class="product-slider-slide">
-            <div class="product-card">
-              <div class="product-left">
-                <img src="./assets/real-bottle-10.png" alt="パティオピーチ (甘口)" class="product-bottle-img">
-                <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-left">
-              </div>
-              <div class="product-right">
-                <img src="./assets/divider-top.svg" alt="divider" class="product-divider divider-top">
-                <h4 class="product-title-text">パティオピーチ<br>（甘口）</h4>
-                <img src="./assets/divider-bottom.svg" alt="divider" class="product-divider divider-bottom">
-                <div class="alc-badge">ALC 4%</div>
-                <div class="price-label">1本あたり</div>
-                <div class="price-value-container">
-                  <span class="price-number">2,600</span><span class="price-unit">円</span>
-                  <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-right">
-                </div>
-                <div class="tax-text">（税込2,860円）</div>
-              </div>
-            </div>
-          </div>
-          <!-- Slide 10 (Non-Alcohol Montigny Brut) -->
-          <div class="product-slider-slide">
-            <div class="product-card">
-              <div class="product-left">
-                <img src="./assets/real-bottle-11.png" alt="ノンアルコール モンテニューブリュット (辛口)" class="product-bottle-img">
-                <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-left">
-              </div>
-              <div class="product-right">
-                <img src="./assets/divider-top.svg" alt="divider" class="product-divider divider-top">
-                <h4 class="product-title-text">ノンアルコール<br>モンテニューブリュット<br>（辛口）</h4>
-                <img src="./assets/divider-bottom.svg" alt="divider" class="product-divider divider-bottom">
-                <div class="price-label">1本あたり</div>
-                <div class="price-value-container">
-                  <span class="price-number">2,600</span><span class="price-unit">円</span>
-                  <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-right">
-                </div>
-                <div class="tax-text">（税込2,860円）</div>
-              </div>
-            </div>
-          </div>
-          <!-- Slide 11 (Mommendol Dry) -->
-          <div class="product-slider-slide">
-            <div class="product-card">
-              <div class="product-left">
-                <img src="./assets/real-bottle-12.png" alt="モマンドールドライ (辛口)" class="product-bottle-img">
-                <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-left">
-              </div>
-              <div class="product-right">
-                <img src="./assets/divider-top.svg" alt="divider" class="product-divider divider-top">
-                <h4 class="product-title-text">モマンドールドライ<br>（辛口）</h4>
-                <img src="./assets/divider-bottom.svg" alt="divider" class="product-divider divider-bottom">
-                <div class="alc-badge">ALC 8.5%</div>
-                <div class="price-label">1本あたり</div>
-                <div class="price-value-container">
-                  <span class="price-number">2,350</span><span class="price-unit">円</span>
-                  <img src="./assets/charcol-stars.svg" alt="sparkle" class="product-stars-right">
-                </div>
-                <div class="tax-text">（税込2,585円）</div>
-              </div>
-            </div>
-          </div>
-
+          <?php
+          $lineup_products = bottle_lp_get_products();
+          if ( $lineup_products ) {
+            foreach ( $lineup_products as $lineup_product ) {
+              bottle_lp_render_product_card( $lineup_product );
+            }
+          }
+          ?>
         </div>
         <!-- Dots for mobile view -->
         <div class="product-dots-container"></div>
@@ -412,9 +194,9 @@
 
       <div class="discount-benefit-section">
         <div class="discount-benefit-title">
-          <img src="./assets/decor-left.svg" alt="ornament" class="benefit-ornament">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/decor-left.svg' ); ?>" alt="ornament" class="benefit-ornament">
           <h4 class="benefit-title-text">本数割特典</h4>
-          <img src="./assets/decor-right.svg" alt="ornament" class="benefit-ornament ornament-right">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/decor-right.svg' ); ?>" alt="ornament" class="benefit-ornament ornament-right">
         </div>
 
         <div class="discount-rows-container">
@@ -426,27 +208,35 @@
             <span class="discount-badge">48本以上</span>
             <span class="discount-text">1本につき<span class="text-pink-val">100円</span>OFF</span>
           </div>
+          <div class="discount-row">
+            <span class="discount-badge">80本以上</span>
+            <span class="discount-text">1本につき<span class="text-pink-val">150円</span>OFF</span>
+          </div>
+          <div class="discount-row">
+            <span class="discount-badge">100本以上</span>
+            <span class="discount-text">1本につき<span class="text-pink-val">200円</span>OFF</span>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="decor-option-section">
       <div class="decor-section-header">
-        <img src="./assets/cr-decor.svg" alt="ornament" class="decor-header-ornament">
+        <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/cr-decor.svg' ); ?>" alt="ornament" class="decor-header-ornament">
         <div class="decor-ribbon-label">
           <span class="decor-ribbon-label-text">追加料金なし</span>
         </div>
         <div class="decor-title-container">
-          <img src="./assets/shine-d.svg" alt="" class="decor-title-sparkle">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/shine-d.svg' ); ?>" alt="" class="decor-title-sparkle">
           <h2 class="decor-section-title"><span class="title-pink">無料</span>でここまで<span class="title-pink">盛れる♡</span></h2>
         </div>
         <div class="decor-section-subtitle-container">
-          <img src="./assets/divider-top.svg" alt="" class="decor-subtitle-divider">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/divider-top.svg' ); ?>" alt="" class="decor-subtitle-divider">
           <p class="decor-section-subtitle">
             王冠・リボン・羽・チャームなど、<br>
             <span class="text-pink">最大5種</span>まで<span class="text-pink">無料</span>で選べる<span class="text-pink">♡</span>
           </p>
-          <img src="./assets/divider-bottom.svg" alt="" class="decor-subtitle-divider">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/divider-bottom.svg' ); ?>" alt="" class="decor-subtitle-divider">
         </div>
       </div>
 
@@ -462,11 +252,11 @@
                 <span class="decor-sparkle-fixed bottom-left"></span>
                 <h4 class="decor-card-title">ネックカバー</h4>
                 <div class="decor-card-img-container">
-                  <img src="./assets/1ネックカバー.png" alt="ネックカバー" class="decor-card-img">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/1ネックカバー.png' ); ?>" alt="ネックカバー" class="decor-card-img">
                 </div>
                 <div class="decor-card-footer">
                   <p class="decor-card-subtext">全<span class="text-up">13</span>種</p>
-                  <img src="./assets/cr-decor-card-inside.svg" alt="divider" class="decor-card-divider">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/cr-decor-card-inside.svg' ); ?>" alt="divider" class="decor-card-divider">
                 </div>
               </div>
 
@@ -476,11 +266,11 @@
                 <span class="decor-sparkle-fixed bottom-right"></span>
                 <h4 class="decor-card-title">レースラベル</h4>
                 <div class="decor-card-img-container">
-                  <img src="./assets/2レースラベル.png" alt="レースラベル" class="decor-card-img">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/2レースラベル.png' ); ?>" alt="レースラベル" class="decor-card-img">
                 </div>
                 <div class="decor-card-footer">
                   <p class="decor-card-subtext">各色</p>
-                  <img src="./assets/cr-decor-card-inside.svg" alt="divider" class="decor-card-divider">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/cr-decor-card-inside.svg' ); ?>" alt="divider" class="decor-card-divider">
                 </div>
               </div>
 
@@ -490,11 +280,11 @@
                 <span class="decor-sparkle-fixed bottom-left"></span>
                 <h4 class="decor-card-title">王冠</h4>
                 <div class="decor-card-img-container">
-                  <img src="./assets/3王冠.png" alt="王冠" class="decor-card-img">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/3王冠.png' ); ?>" alt="王冠" class="decor-card-img">
                 </div>
                 <div class="decor-card-footer">
                   <p class="decor-card-subtext">各色</p>
-                  <img src="./assets/cr-decor-card-inside.svg" alt="divider" class="decor-card-divider">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/cr-decor-card-inside.svg' ); ?>" alt="divider" class="decor-card-divider">
                 </div>
               </div>
 
@@ -507,11 +297,11 @@
                 <span class="decor-sparkle-fixed bottom-left"></span>
                 <h4 class="decor-card-title">羽</h4>
                 <div class="decor-card-img-container">
-                  <img src="./assets/4羽.png" alt="羽" class="decor-card-img">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/4羽.png' ); ?>" alt="羽" class="decor-card-img">
                 </div>
                 <div class="decor-card-footer">
                   <p class="decor-card-subtext">各色</p>
-                  <img src="./assets/cr-decor-card-inside.svg" alt="divider" class="decor-card-divider">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/cr-decor-card-inside.svg' ); ?>" alt="divider" class="decor-card-divider">
                 </div>
               </div>
             </div>
@@ -526,11 +316,11 @@
                 <span class="decor-sparkle-fixed bottom-left"></span>
                 <h4 class="decor-card-title">ダブルリボン</h4>
                 <div class="decor-card-img-container">
-                  <img src="./assets/5ダブルリボン.png" alt="ダブルリボン" class="decor-card-img">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/5ダブルリボン.png' ); ?>" alt="ダブルリボン" class="decor-card-img">
                 </div>
                 <div class="decor-card-footer">
                   <p class="decor-card-subtext">各色</p>
-                  <img src="./assets/cr-decor-card-inside.svg" alt="divider" class="decor-card-divider">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/cr-decor-card-inside.svg' ); ?>" alt="divider" class="decor-card-divider">
                 </div>
               </div>
 
@@ -540,11 +330,11 @@
                 <span class="decor-sparkle-fixed bottom-right"></span>
                 <h4 class="decor-card-title">チャーム</h4>
                 <div class="decor-card-img-container">
-                  <img src="./assets/6チャーム.png" alt="チャーム" class="decor-card-img">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/6チャーム.png' ); ?>" alt="チャーム" class="decor-card-img">
                 </div>
                 <div class="decor-card-footer">
                   <p class="decor-card-subtext">各種</p>
-                  <img src="./assets/cr-decor-card-inside.svg" alt="divider" class="decor-card-divider">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/cr-decor-card-inside.svg' ); ?>" alt="divider" class="decor-card-divider">
                 </div>
               </div>
 
@@ -554,11 +344,11 @@
                 <span class="decor-sparkle-fixed bottom-left"></span>
                 <h4 class="decor-card-title">魔法のりぼん</h4>
                 <div class="decor-card-img-container">
-                  <img src="./assets/7魔法のりぼん.png" alt="魔法のりぼん" class="decor-card-img">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/7魔法のりぼん.png' ); ?>" alt="魔法のりぼん" class="decor-card-img">
                 </div>
                 <div class="decor-card-footer">
                   <p class="decor-card-subtext">各色</p>
-                  <img src="./assets/cr-decor-card-inside.svg" alt="divider" class="decor-card-divider">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/cr-decor-card-inside.svg' ); ?>" alt="divider" class="decor-card-divider">
                 </div>
               </div>
 
@@ -571,11 +361,11 @@
                 <span class="decor-sparkle-fixed bottom-left"></span>
                 <h4 class="decor-card-title">ラインストーン</h4>
                 <div class="decor-card-img-container">
-                  <img src="./assets/8ラインストーン.png" alt="ラインストーン" class="decor-card-img">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/8ラインストーン.png' ); ?>" alt="ラインストーン" class="decor-card-img">
                 </div>
                 <div class="decor-card-footer">
                   <p class="decor-card-subtext">各色</p>
-                  <img src="./assets/cr-decor-card-inside.svg" alt="divider" class="decor-card-divider">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/cr-decor-card-inside.svg' ); ?>" alt="divider" class="decor-card-divider">
                 </div>
               </div>
             </div>
@@ -590,11 +380,11 @@
                 <span class="decor-sparkle-fixed bottom-left"></span>
                 <h4 class="decor-card-title">ミニリボン</h4>
                 <div class="decor-card-img-container">
-                  <img src="./assets/9ミニリボン.png" alt="ミニリボン" class="decor-card-img">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/9ミニリボン.png' ); ?>" alt="ミニリボン" class="decor-card-img">
                 </div>
                 <div class="decor-card-footer">
                   <p class="decor-card-subtext">各色</p>
-                  <img src="./assets/cr-decor-card-inside.svg" alt="divider" class="decor-card-divider">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/cr-decor-card-inside.svg' ); ?>" alt="divider" class="decor-card-divider">
                 </div>
               </div>
 
@@ -604,11 +394,11 @@
                 <span class="decor-sparkle-fixed bottom-right"></span>
                 <h4 class="decor-card-title">蝶</h4>
                 <div class="decor-card-img-container">
-                  <img src="./assets/10蝶.png" alt="蝶" class="decor-card-img">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/10蝶.png' ); ?>" alt="蝶" class="decor-card-img">
                 </div>
                 <div class="decor-card-footer">
                   <p class="decor-card-subtext">各色</p>
-                  <img src="./assets/cr-decor-card-inside.svg" alt="divider" class="decor-card-divider">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/cr-decor-card-inside.svg' ); ?>" alt="divider" class="decor-card-divider">
                 </div>
               </div>
 
@@ -618,11 +408,11 @@
                 <span class="decor-sparkle-fixed bottom-right"></span>
                 <h4 class="decor-card-title">ストーンティアラ</h4>
                 <div class="decor-card-img-container">
-                  <img src="./assets/11ストーンティアラ.png" alt="ストーンティアラ" class="decor-card-img">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/11ストーンティアラ.png' ); ?>" alt="ストーンティアラ" class="decor-card-img">
                 </div>
                 <div class="decor-card-footer">
                   <p class="decor-card-subtext">各色</p>
-                  <img src="./assets/cr-decor-card-inside.svg" alt="divider" class="decor-card-divider">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/cr-decor-card-inside.svg' ); ?>" alt="divider" class="decor-card-divider">
                 </div>
               </div>
 
@@ -632,11 +422,11 @@
                 <span class="decor-sparkle-fixed bottom-right"></span>
                 <h4 class="decor-card-title">シールラベル</h4>
                 <div class="decor-card-img-container">
-                  <img src="./assets/12シールラベル.png" alt="シールラベル" class="decor-card-img">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/12シールラベル.png' ); ?>" alt="シールラベル" class="decor-card-img">
                 </div>
                 <div class="decor-card-footer">
                   <p class="decor-card-subtext">各色</p>
-                  <img src="./assets/cr-decor-card-inside.svg" alt="divider" class="decor-card-divider">
+                  <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/cr-decor-card-inside.svg' ); ?>" alt="divider" class="decor-card-divider">
                 </div>
               </div>
             </div>
@@ -653,11 +443,11 @@
 
       <!-- Footer Prompt -->
       <div class="decor-footer-prompt">
-        <img src="./assets/cr-dots-right.svg" alt="dots" class="prompt-dots dots-right">
+        <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/cr-dots-right.svg' ); ?>" alt="dots" class="prompt-dots dots-right">
         <span class="prompt-text">他の無料オプションもスワイプで見る</span>
-        <img src="./assets/cr-dots-left.svg" alt="dots" class="prompt-dots dots-left">
-        <img src="./assets/start-filled-1.svg" alt="star-left" class="star-left-decor-footer" />
-        <img src="./assets/star-filled-2.svg" alt="star-right" class="star-right-decor-footer" />
+        <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/cr-dots-left.svg' ); ?>" alt="dots" class="prompt-dots dots-left">
+        <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/start-filled-1.svg' ); ?>" alt="star-left" class="star-left-decor-footer" />
+        <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/star-filled-2.svg' ); ?>" alt="star-right" class="star-right-decor-footer" />
 
       </div>
     </section>
@@ -665,11 +455,11 @@
     <!-- Paid Decor Option Section -->
     <section class="paid-decor-section">
       <div class="paid-section-header">
-        <img src="./assets/cr-decor.svg" alt="ornament" class="paid-header-ornament">
+        <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/cr-decor.svg' ); ?>" alt="ornament" class="paid-header-ornament">
         <div class="paid-title-container">
-          <img src="./assets/lh-s.svg" alt="heart sparkle" class="paid-title-left-heart">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/lh-s.svg' ); ?>" alt="heart sparkle" class="paid-title-left-heart">
           <h2 class="paid-section-title"><span class="title-pink">有料</span>でさらなる<span class="title-pink">完成度♡</span></h2>
-          <img src="./assets/shine-d.svg" alt="heart sparkle" class="paid-title-right-sparkles">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/shine-d.svg' ); ?>" alt="heart sparkle" class="paid-title-right-sparkles">
         </div>
       </div>
 
@@ -677,54 +467,54 @@
         <div class="paid-cards-grid">
           <!-- Card 1 -->
           <div class="paid-card">
-            <img src="./assets/long-heart.svg" alt="" class="paid-card-heart deco-c1-left">
-            <img src="./assets/yellow-s.svg" alt="" class="paid-card-sparkle deco-c1-right">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/long-heart.svg' ); ?>" alt="" class="paid-card-heart deco-c1-left">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/yellow-s.svg' ); ?>" alt="" class="paid-card-sparkle deco-c1-right">
             <h4 class="paid-card-title">アクキー</h4>
             <div class="paid-card-img-container">
-              <img src="./assets/1アクキー.png" alt="アクキー" class="paid-card-img">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/1アクキー.png' ); ?>" alt="アクキー" class="paid-card-img">
             </div>
             <div class="paid-card-footer">
-              <img src="./assets/cr-decor-card-inside.svg" alt="divider" class="paid-card-divider">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/cr-decor-card-inside.svg' ); ?>" alt="divider" class="paid-card-divider">
             </div>
           </div>
 
           <!-- Card 2 -->
           <div class="paid-card">
-            <img src="./assets/long-heart.svg" alt="" class="paid-card-heart deco-c2-left">
-            <img src="./assets/yellow-s.svg" alt="" class="paid-card-sparkle deco-c2-right">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/long-heart.svg' ); ?>" alt="" class="paid-card-heart deco-c2-left">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/yellow-s.svg' ); ?>" alt="" class="paid-card-sparkle deco-c2-right">
             <h4 class="paid-card-title">ダブルレース</h4>
             <div class="paid-card-img-container">
-              <img src="./assets/2ダブルレース.png" alt="ダブルレース" class="paid-card-img">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/2ダブルレース.png' ); ?>" alt="ダブルレース" class="paid-card-img">
             </div>
             <div class="paid-card-footer">
               <p class="paid-card-subtext">各色</p>
-              <img src="./assets/cr-decor-card-inside.svg" alt="divider" class="paid-card-divider">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/cr-decor-card-inside.svg' ); ?>" alt="divider" class="paid-card-divider">
             </div>
           </div>
 
           <!-- Card 3 -->
           <div class="paid-card">
-            <img src="./assets/yellow-s.svg" alt="" class="paid-card-sparkle deco-c3-left">
-            <img src="./assets/long-heart.svg" alt="" class="paid-card-heart deco-c3-right">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/yellow-s.svg' ); ?>" alt="" class="paid-card-sparkle deco-c3-left">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/long-heart.svg' ); ?>" alt="" class="paid-card-heart deco-c3-right">
             <h4 class="paid-card-title">LED</h4>
             <div class="paid-card-img-container">
-              <img src="./assets/3LED.png" alt="LED" class="paid-card-img">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/3LED.png' ); ?>" alt="LED" class="paid-card-img">
             </div>
             <div class="paid-card-footer">
-              <img src="./assets/cr-decor-card-inside.svg" alt="divider" class="paid-card-divider">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/cr-decor-card-inside.svg' ); ?>" alt="divider" class="paid-card-divider">
             </div>
           </div>
 
           <!-- Card 4 -->
           <div class="paid-card">
-            <img src="./assets/long-heart.svg" alt="" class="paid-card-heart deco-c4-left">
-            <img src="./assets/yellow-s.svg" alt="" class="paid-card-sparkle deco-c4-right">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/long-heart.svg' ); ?>" alt="" class="paid-card-heart deco-c4-left">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/yellow-s.svg' ); ?>" alt="" class="paid-card-sparkle deco-c4-right">
             <h4 class="paid-card-title">ブロマイドキー</h4>
             <div class="paid-card-img-container">
-              <img src="./assets/4ブロマイドキー.png" alt="ブロマイドキー" class="paid-card-img">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/4ブロマイドキー.png' ); ?>" alt="ブロマイドキー" class="paid-card-img">
             </div>
             <div class="paid-card-footer">
-              <img src="./assets/cr-decor-card-inside.svg" alt="divider" class="paid-card-divider">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/cr-decor-card-inside.svg' ); ?>" alt="divider" class="paid-card-divider">
             </div>
           </div>
         </div>
@@ -738,15 +528,15 @@
           <div class="comb-title-text-group">
             <span class="comb-title-sub">組み合わせは
 
-              <img src="assets/heart-with-star.svg" alt="sparkle" class="comb-header-sparkle left">
-              <img src="assets/star-pink.svg" alt="sparkle" class="comb-header-sparkle right">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/heart-with-star.svg' ); ?>" alt="sparkle" class="comb-header-sparkle left">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/star-pink.svg' ); ?>" alt="sparkle" class="comb-header-sparkle right">
             </span>
             <h2 class="comb-title-main">100 <span class="comb-title-pink">通り以上♡</h2>
           </div>
         </div>
         <p class="combinations-subtitle">
           世界にひとつだけのオリジナルに<span class="text-pink">♡</span>
-          <img src="assets/star-pink.svg" alt="sparkle" class="comb-header-sparkle left-bottom">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/star-pink.svg' ); ?>" alt="sparkle" class="comb-header-sparkle left-bottom">
 
         </p>
       </div>
@@ -758,14 +548,14 @@
     <section class="limited-time-section">
       <div class="limited-time-main">
         <div class="limited-time-content">
-          <img src="./assets/limited-time-title.svg" class="title-img" />
-          <img src="./assets/limited-time-banner.svg" class="banner-img" />
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/limited-time-title.svg' ); ?>" class="title-img" />
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/limited-time-banner.svg' ); ?>" class="banner-img" />
           <p>友達追加でクーポンGET<span class="text-pink">♡</span><br />
             今すぐ使えます！</p>
-          <button class="limited-time-button">
+          <a href="<?php echo esc_url( BOTTLE_LP_LINE_URL ); ?>" class="limited-time-button">
             限定クーポンゲットする
-            <img src="./assets/right-arrow.svg" class="limited-time-btn" />
-          </button>
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/right-arrow.svg' ); ?>" class="limited-time-btn" alt="" />
+          </a>
         </div>
       </div>
     </section>
@@ -776,9 +566,9 @@
       <div class="design-collection-section">
         <div class="dc-header">
           <div class="dc-title-container">
-            <img src="assets/heart-w-lines.svg" alt="sparkle" class="dc-header-sparkle left">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/heart-w-lines.svg' ); ?>" alt="sparkle" class="dc-header-sparkle left">
             <h2 class="dc-section-title">DESIGN<br>COLLECTION</h2>
-            <img src="assets/star-pink.svg" alt="sparkle" class="dc-header-sparkle right">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/star-pink.svg' ); ?>" alt="sparkle" class="dc-header-sparkle right">
           </div>
           <p class="dc-subtitle">人気のデザインをチェック <span class="text-pink">♡</span></p>
         </div>
@@ -787,55 +577,55 @@
         <div class="dc-showcase-wrapper" role="region" aria-roledescription="carousel" aria-label="DESIGN COLLECTION">
           <div class="dc-showcase-track">
             <div class="dc-showcase-item">
-              <img src="assets/slide1.png" alt="オリジナルシャンパン デザイン 1" width="1254" height="1254"
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/slide1.png' ); ?>" alt="オリジナルシャンパン デザイン 1" width="1254" height="1254"
                    decoding="async" loading="eager" fetchpriority="high" draggable="false">
             </div>
             <div class="dc-showcase-item">
-              <img src="assets/slide2.png" alt="オリジナルシャンパン デザイン 2" width="1254" height="1254"
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/slide2.png' ); ?>" alt="オリジナルシャンパン デザイン 2" width="1254" height="1254"
                    decoding="async" loading="eager" fetchpriority="high" draggable="false">
             </div>
             <div class="dc-showcase-item">
-              <img src="assets/slide3.png" alt="オリジナルシャンパン デザイン 3" width="1254" height="1254"
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/slide3.png' ); ?>" alt="オリジナルシャンパン デザイン 3" width="1254" height="1254"
                    decoding="async" loading="lazy" draggable="false">
             </div>
             <div class="dc-showcase-item">
-              <img src="assets/slide4.png" alt="オリジナルシャンパン デザイン 4" width="1254" height="1254"
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/slide4.png' ); ?>" alt="オリジナルシャンパン デザイン 4" width="1254" height="1254"
                    decoding="async" loading="lazy" draggable="false">
             </div>
             <div class="dc-showcase-item">
-              <img src="assets/slide5.png" alt="オリジナルシャンパン デザイン 5" width="1254" height="1254"
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/slide5.png' ); ?>" alt="オリジナルシャンパン デザイン 5" width="1254" height="1254"
                    decoding="async" loading="lazy" draggable="false">
             </div>
             <div class="dc-showcase-item">
-              <img src="assets/slide6.png" alt="オリジナルシャンパン デザイン 6" width="1254" height="1254"
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/slide6.png' ); ?>" alt="オリジナルシャンパン デザイン 6" width="1254" height="1254"
                    decoding="async" loading="lazy" draggable="false">
             </div>
             <div class="dc-showcase-item">
-              <img src="assets/slide7.png" alt="オリジナルシャンパン デザイン 7" width="1254" height="1254"
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/slide7.png' ); ?>" alt="オリジナルシャンパン デザイン 7" width="1254" height="1254"
                    decoding="async" loading="lazy" draggable="false">
             </div>
             <div class="dc-showcase-item">
-              <img src="assets/slide8.png" alt="オリジナルシャンパン デザイン 8" width="1254" height="1254"
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/slide8.png' ); ?>" alt="オリジナルシャンパン デザイン 8" width="1254" height="1254"
                    decoding="async" loading="lazy" draggable="false">
             </div>
             <div class="dc-showcase-item">
-              <img src="assets/slide9.png" alt="オリジナルシャンパン デザイン 9" width="1254" height="1254"
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/slide9.png' ); ?>" alt="オリジナルシャンパン デザイン 9" width="1254" height="1254"
                    decoding="async" loading="lazy" draggable="false">
             </div>
             <div class="dc-showcase-item">
-              <img src="assets/slide10.png" alt="オリジナルシャンパン デザイン 10" width="1254" height="1254"
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/slide10.png' ); ?>" alt="オリジナルシャンパン デザイン 10" width="1254" height="1254"
                    decoding="async" loading="lazy" draggable="false">
             </div>
             <div class="dc-showcase-item">
-              <img src="assets/slide11.png" alt="オリジナルシャンパン デザイン 11" width="1254" height="1254"
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/slide11.png' ); ?>" alt="オリジナルシャンパン デザイン 11" width="1254" height="1254"
                    decoding="async" loading="lazy" draggable="false">
             </div>
             <div class="dc-showcase-item">
-              <img src="assets/slide12.png" alt="オリジナルシャンパン デザイン 12" width="1254" height="1254"
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/slide12.png' ); ?>" alt="オリジナルシャンパン デザイン 12" width="1254" height="1254"
                    decoding="async" loading="lazy" draggable="false">
             </div>
             <div class="dc-showcase-item">
-              <img src="assets/slide13.png" alt="オリジナルシャンパン デザイン 13" width="1254" height="1254"
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/slide13.png' ); ?>" alt="オリジナルシャンパン デザイン 13" width="1254" height="1254"
                    decoding="async" loading="lazy" draggable="false">
             </div>
           </div>
@@ -846,21 +636,24 @@
         <!-- Original Champagne Examples -->
         <div class="dc-real-examples-header">
           <h3 class="dc-real-title"><span class="text-pink"> オリシャン</span>実例</h3>
-          <img src="assets/dc-collection-saperator.svg" alt="separator" class="dc-separator">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/dc-collection-saperator.svg' ); ?>" alt="separator" class="dc-separator">
           <p class="dc-real-subtitle">たくさんの「かわいい！」をいただいてます<span class="text-pink">♡</span></p>
         </div>
 
         <!-- Grid of Real Images -->
         <div class="dc-grid-container">
-          <div class="dc-grid-item"><img src="assets/1.png" alt="Example 1"></div>
-          <div class="dc-grid-item"><img src="assets/2.png" alt="Example 2"></div>
-          <div class="dc-grid-item"><img src="assets/3.png" alt="Example 3"></div>
-          <div class="dc-grid-item"><img src="assets/4.png" alt="Example 4"></div>
-          <div class="dc-grid-item"><img src="assets/6.png" alt="Example 6"></div>
-          <div class="dc-grid-item"><img src="assets/7.png" alt="Example 7"></div>
-          <div class="dc-grid-item"><img src="assets/8.png" alt="Example 8"></div>
-          <div class="dc-grid-item"><img src="assets/9.png" alt="Example 9"></div>
-          <div class="dc-grid-item"><img src="assets/10.png" alt="Example 10"></div>
+          <div class="dc-grid-item"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/11.png' ); ?>" alt="Example 1"></div>
+          <div class="dc-grid-item"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/12.jpg' ); ?>" alt="Example 2"></div>
+          <div class="dc-grid-item"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/13.jpg' ); ?>" alt="Example 3"></div>
+          <div class="dc-grid-item"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/1.png' ); ?>" alt="Example 1"></div>
+          <div class="dc-grid-item"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/2.png' ); ?>" alt="Example 2"></div>
+          <div class="dc-grid-item"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/3.png' ); ?>" alt="Example 3"></div>
+          <div class="dc-grid-item"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/4.png' ); ?>" alt="Example 4"></div>
+          <div class="dc-grid-item"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/6.png' ); ?>" alt="Example 6"></div>
+          <div class="dc-grid-item"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/7.png' ); ?>" alt="Example 7"></div>
+          <div class="dc-grid-item"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/8.png' ); ?>" alt="Example 8"></div>
+          <div class="dc-grid-item"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/9.png' ); ?>" alt="Example 9"></div>
+          <div class="dc-grid-item"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/10.png' ); ?>" alt="Example 10"></div>
         </div>
       </div>
     </section>
@@ -870,7 +663,7 @@
       <div class="voice-header">
         <span class="voice-title-top">Voice</span>
         <h2 class="voice-title-main"><span class="text-pink"> お客様</span> の<span class="text-pink">声</span></h2>
-        <img src="assets/dc-collection-saperator.svg" alt="separator" class="voice-separator">
+        <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/dc-collection-saperator.svg' ); ?>" alt="separator" class="voice-separator">
       </div>
 
       <div class="voice-cards-container">
@@ -878,16 +671,16 @@
         <div class="voice-card left-avatar">
           <div class="voice-avatar-container">
             <div class="voice-avatar-circle pink-theme">
-              <img src="assets/feedback-user-1.svg" alt="User 1" class="voice-avatar-img">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/feedback-user-1.svg' ); ?>" alt="User 1" class="voice-avatar-img">
             </div>
 
           </div>
           <div class="voice-bubble">
-            <img src="assets/star-pink.svg" alt="sparkle" class="voice-decor-sparkle">
-            <img src="assets/long-heart.svg" alt="heart" class="voice-decor-heart">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/star-pink.svg' ); ?>" alt="sparkle" class="voice-decor-sparkle">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/long-heart.svg' ); ?>" alt="heart" class="voice-decor-heart">
 
             <div class="voice-stars">
-              <img src="assets/5-stars.svg" alt="5 Stars">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/5-stars.svg' ); ?>" alt="5 Stars">
             </div>
             <p class="voice-text">
 お世話になっております！ お礼が遅くなってしまいましたが、無事に届き、生 誕祭にも間に合いました🥳 急ぎの発注だったにも関わらず、丁寧に対応してく ださりありがとうございました！！ また他のキャストの生誕などで利用させていただき たいと思います。 その際は、ぜひよろしくお願いいたします！！            <span class="voice-author">コンカフェキャスト M様</span>
@@ -897,10 +690,10 @@
         <!-- Card 2 -->
         <div class="voice-card right-avatar">
           <div class="voice-bubble">
-            <img src="assets/yellow-star.svg" alt="sparkle" class="voice-decor-sparkle">
-            <img src="assets/long-heart.svg" alt="heart" class="voice-decor-heart">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/yellow-star.svg' ); ?>" alt="sparkle" class="voice-decor-sparkle">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/long-heart.svg' ); ?>" alt="heart" class="voice-decor-heart">
             <div class="voice-stars">
-              <img src="assets/5-stars.svg" alt="5 Stars">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/5-stars.svg' ); ?>" alt="5 Stars">
             </div>
             <p class="voice-text"> 先ほど無事に商品が届きまして、確認させて もらいました。 クオリティが高く、素晴らしいものでした。    
 ありがとうございます。
@@ -908,7 +701,7 @@
           </div>
           <div class="voice-avatar-container">
             <div class="voice-avatar-circle yellow-theme">
-              <img src="assets/feedback-user-2.svg" alt="User 2" class="voice-avatar-img">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/feedback-user-2.svg' ); ?>" alt="User 2" class="voice-avatar-img">
             </div>
 
           </div>
@@ -918,15 +711,15 @@
         <div class="voice-card left-avatar">
           <div class="voice-avatar-container">
             <div class="voice-avatar-circle purple-theme">
-              <img src="assets/feedback-user-3.svg" alt="User 3" class="voice-avatar-img">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/feedback-user-3.svg' ); ?>" alt="User 3" class="voice-avatar-img">
             </div>
 
           </div>
           <div class="voice-bubble">
-            <img src="assets/purple-star.svg" alt="sparkle" class="voice-decor-sparkle">
-            <img src="assets/long-heart.svg" alt="heart" class="voice-decor-heart">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/purple-star.svg' ); ?>" alt="sparkle" class="voice-decor-sparkle">
+            <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/long-heart.svg' ); ?>" alt="heart" class="voice-decor-heart">
             <div class="voice-stars">
-              <img src="assets/5-stars.svg" alt="5 Stars">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/5-stars.svg' ); ?>" alt="5 Stars">
             </div>
             <p class="voice-text">先ほど商品届きました！！！大満足です！！！！素敵すぎるオリシャンを作成いただきまして、またリピートさせていただく予定です！ありがとうございます！！</p>
             <span class="voice-author">個人利用 K様</span>
@@ -948,7 +741,7 @@
           <div class="flow-num-badge">01</div>
           <div class="flow-main-content">
             <div class="flow-icon-container">
-              <img src="assets/pink-message.svg" alt="LINEで友だち追加" class="flow-icon">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/pink-message.svg' ); ?>" alt="LINEで友だち追加" class="flow-icon">
             </div>
             <div class="flow-info-group">
               <h3 class="flow-card-title"><span class="text-pink">LINE</span>で友だち追加</h3>
@@ -963,7 +756,7 @@
           <div class="flow-num-badge">02</div>
           <div class="flow-main-content">
             <div class="flow-icon-container">
-              <img src="assets/pink-calc.svg" alt="お見積り・ご相談" class="flow-icon">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/pink-calc.svg' ); ?>" alt="お見積り・ご相談" class="flow-icon">
             </div>
             <div class="flow-info-group">
               <h3 class="flow-card-title">お見積り・ご相談</h3>
@@ -977,7 +770,7 @@
           <div class="flow-num-badge">03</div>
           <div class="flow-main-content">
             <div class="flow-icon-container">
-              <img src="assets/pink-brush.svg" alt="デザイン作成・確認" class="flow-icon">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/pink-brush.svg' ); ?>" alt="デザイン作成・確認" class="flow-icon">
             </div>
             <div class="flow-info-group">
               <h3 class="flow-card-title">デザイン作成・確認</h3>
@@ -992,7 +785,7 @@
           <div class="flow-num-badge">04</div>
           <div class="flow-main-content">
             <div class="flow-icon-container">
-              <img src="assets/pink-bottle-1.svg" alt="制作・発送" class="flow-icon">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/pink-bottle-1.svg' ); ?>" alt="制作・発送" class="flow-icon">
             </div>
             <div class="flow-info-group">
               <h3 class="flow-card-title">制作・発送</h3>
@@ -1005,8 +798,8 @@
       </div>
 
       <div class="flow-cta-wrapper">
-        <a href="#" class="flow-cta-button">
-          <img src="assets/line-icon.svg" alt="LINE" class="flow-cta-icon">
+        <a href="<?php echo esc_url( BOTTLE_LP_LINE_URL ); ?>" class="flow-cta-button">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/line-icon.svg' ); ?>" alt="LINE" class="flow-cta-icon">
           <span>LINEで相談する</span>
           <span class="flow-cta-arrow"></span>
         </a>
@@ -1159,7 +952,7 @@
           <!-- Item 1 -->
           <div class="support-item item-1">
             <div class="support-icon-wrap">
-              <img src="assets/support-headset.svg" alt="丁寧なサポート" class="support-icon">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/support-headset.svg' ); ?>" alt="丁寧なサポート" class="support-icon">
             </div>
             <h3 class="support-item-title">丁寧なサポート</h3>
             <p class="support-item-desc">専任スタッフが対応</p>
@@ -1171,7 +964,7 @@
           <!-- Item 2 -->
           <div class="support-item item-2">
             <div class="support-icon-wrap">
-              <img src="assets/support-like.svg" alt="高品質でお届け" class="support-icon">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/support-like.svg' ); ?>" alt="高品質でお届け" class="support-icon">
             </div>
             <h3 class="support-item-title">高品質でお届け</h3>
             <p class="support-item-desc">1本ずつ心を込めて制作</p>
@@ -1183,7 +976,7 @@
           <!-- Item 3 -->
           <div class="support-item item-3">
             <div class="support-icon-wrap">
-              <img src="assets/support-shield.svg" alt="個人情報保護" class="support-icon">
+              <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/support-shield.svg' ); ?>" alt="個人情報保護" class="support-icon">
             </div>
             <h3 class="support-item-title">個人情報保護</h3>
             <p class="support-item-desc">安心のセキュリティ</p>
@@ -1199,10 +992,10 @@
           特別な瞬間をもっと輝かせよう♡
         </h2>
 
-        <img src="assets/bottles-group.png" alt="Bottles Group" class="footer-bottoles"/>
+        <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/bottles-group.png' ); ?>" alt="Bottles Group" class="footer-bottoles"/>
         <div class="footer-btn-wrap">
-        <a href="#" class="flow-cta-button">
-          <img src="assets/line-icon.svg" alt="LINE" class="flow-cta-icon">
+        <a href="<?php echo esc_url( BOTTLE_LP_LINE_URL ); ?>" class="flow-cta-button">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/line-icon.svg' ); ?>" alt="LINE" class="flow-cta-icon">
           <span>LINEで相談する</span>
           <span class="flow-cta-arrow"></span>
         </a>
@@ -1215,18 +1008,27 @@
 
     <!-- Main Footer Section -->
     <footer class="main-footer">
+      <div class="footer-brand">
+        <img
+          src="<?php echo esc_url( get_template_directory_uri() . '/assets/logo.png' ); ?>"
+          alt="おりしゃんえーす ORISHAN ACE"
+          class="footer-logo-img"
+          width="200"
+          height="129"
+          loading="lazy"
+          decoding="async"
+        >
+      </div>
       <div class="footer-links">
-        <a href="tokushoho.html" class="footer-link">特定商取引法に基づく表記</a>
-        <a href="shirui.html" class="footer-link">酒類販売管理者標識</a>
-        <a href="contact.html" class="footer-link">お問い合わせ</a>
+        <a href="<?php echo esc_url( bottle_lp_page_url( 'tokushoho' ) ); ?>" class="footer-link">特定商取引法に基づく表記</a>
+        <a href="<?php echo esc_url( bottle_lp_page_url( 'shirui' ) ); ?>" class="footer-link">酒類販売管理者標識</a>
+        <a href="<?php echo esc_url( bottle_lp_page_url( 'contact' ) ); ?>" class="footer-link">お問い合わせ</a>
       </div>
       <div class="footer-copyright-bar">
         <div class="footer-copyright">Copyright(C)　2026 NR2 inc. All rights reserved.</div>
       </div>
     </footer>
+</div>
 
-    <script src="script.js?v=1.1"></script>
-  </div>
-</body>
-
-</html>
+<?php
+get_footer();

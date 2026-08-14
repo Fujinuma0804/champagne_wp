@@ -624,60 +624,64 @@ document.addEventListener('DOMContentLoaded', () => {
   generateRandomStars();
 
   // --- COMBINATIONS CARDS GENERATOR ---
+  const assetBase = (typeof bottleLpData !== 'undefined' && bottleLpData.themeUri)
+    ? String(bottleLpData.themeUri).replace(/\/$/, '') + '/'
+    : '';
+
   const combinationsData = [
     {
       name: "王道かわいい",
-      image: "assets/cp-1.png",
+      image: assetBase + "assets/cp-1.png",
       borderColor: "#FF9BBE",
       textColor: "#FF457D",
       bgColor: "#FFECEF",
       shadowColor: "rgba(255, 69, 125, 0.25)",
-      icon: "assets/pink.svg"
+      icon: assetBase + "assets/pink.svg"
     },
     {
       name: "天使界隈",
-      image: "assets/cp-2.png",
+      image: assetBase + "assets/cp-2.png",
       borderColor: "#164F99",
       textColor: "#164F99",
       bgColor: "#EAF3FF",
       shadowColor: "rgba(74, 144, 226, 0.25)",
-      icon: "assets/blue.svg"
+      icon: assetBase + "assets/blue.svg"
     },
     {
       name: "大人フェミニン",
-      image: "assets/cp-3.png",
+      image: assetBase + "assets/cp-3.png",
       borderColor: "#FF9595",
       textColor: "#FF6C6C",
       bgColor: "#FFE5E5",
       shadowColor: "rgba(224, 90, 71, 0.25)",
-      icon: "assets/kesri.svg"
+      icon: assetBase + "assets/kesri.svg"
     },
     {
       name: "華やか上品",
-      image: "assets/cp-4.png",
+      image: assetBase + "assets/cp-4.png",
       borderColor: "#F2AA00",
       textColor: "#F2AA00",
       bgColor: "#F8FADD",
       shadowColor: "rgba(184, 157, 24, 0.22)",
-      icon: "assets/yellow.svg"
+      icon: assetBase + "assets/yellow.svg"
     },
     {
       name: "大人きれい",
-      image: "assets/cp-6.png",
+      image: assetBase + "assets/cp-6.png",
       borderColor: "#464646",
       textColor: "#262626",
       bgColor: "#EDEDED",
       shadowColor: "rgba(10, 10, 10, 0.2)",
-      icon: "assets/black.svg"
+      icon: assetBase + "assets/black.svg"
     },
     {
       name: "ダークゴシック",
-      image: "assets/cp-5.png",
+      image: assetBase + "assets/cp-5.png",
       borderColor: "#B269C5",
       textColor: "#B269C5",
       bgColor: "#F5E5F9",
       shadowColor: "rgba(138, 43, 226, 0.25)",
-      icon: "assets/purple.svg"
+      icon: assetBase + "assets/purple.svg"
     }
   ];
 
@@ -734,5 +738,6 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }
   });
+
 });
 
